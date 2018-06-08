@@ -6,8 +6,10 @@ I changed keras' Dense layer to implement Cosine Metric Learning as proposed in:
 
 Implementation details:
 I changed the following function:
-_output = K.dot(inputs, self.kernel)_
+`__output = K.dot(inputs, self.kernel)__`
+
 to 
-_output = K.dot(K.l2_normalize(inputs), K.l2_normalize(self.kernel))_
+
+`__output = K.dot(K.l2_normalize(inputs), K.l2_normalize(self.kernel))__`
 
 and set the default activation function to "softmax" and "use_bias" to _False_
