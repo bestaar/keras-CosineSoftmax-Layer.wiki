@@ -6,6 +6,7 @@ I changed keras' Dense layer to implement Cosine Metric Learning as proposed in:
 
 Implementation details:
 I changed the following function:
+
 `__output = K.dot(inputs, self.kernel)__`
 
 to 
